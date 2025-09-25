@@ -1,0 +1,19 @@
+{
+  "name": "node-jenkins-k8s-demo",
+  "version": "1.0.0",
+  "description": "Simple Node app for Jenkins → Docker → Kubernetes demo",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "jest --runInBand --coverage"
+  },
+  "author": "Pranjal Singh",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0",
+    "supertest": "^6.3.3"
+  }
+}
